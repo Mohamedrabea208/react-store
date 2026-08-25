@@ -1,0 +1,239 @@
+*{
+    box-sizing: border-box;
+    max-width: 1275px;
+}
+.navber-dark {
+  background-color: #1a2740 ;
+  border-bottom: 3px solid #c9a227;
+}
+
+.navbar-brand {
+  color: #c9a227 ;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 5px;
+}
+
+.navbar-nav .nav-link {
+  color: #090e3d ;
+  font-weight: 500;
+  padding: 0.5rem 1rem ;
+  transition: color 0.25s ease, border-bottom 0.25s ease;
+  border-bottom: 2px solid transparent;
+}
+.navbar-nav .nav-link.active {
+  color: #c9a227 ;
+  border-bottom: 2px solid #c9a227;
+  font-weight: bold;
+}
+.navbar-nav .nav-link:active,
+.navbar-nav .nav-link:focus,
+.navbar-nav .nav-link:hover {
+  color: #c9a227 ;
+  border-bottom: 2px solid #c9a227;
+  font-weight: bold;
+}
+
+
+.navbar-toggler {
+  border: 1px solid #c9a227 ;
+}
+
+.navbar-toggler-icon {
+  filter: invert(80%) sepia(40%) saturate(400%) hue-rotate(15deg);
+}
+.head{
+    color: #090e3d;
+}
+.lok,
+.addres p{
+    font-size: 18px;
+    line-height: 1.8;
+    color: #777;
+}
+.imges{
+    width: 100%;
+    border-radius: 30px;
+    overflow: hidden;
+}
+.btn{
+    margin: 10px;
+    background-color: white;
+    border: 1px solid #090e3d ;
+}
+.btn:hover,.btn:active,.btn:focus{
+    background-color: #090e3d;
+    transition:0.3s ;
+    color: white;
+    font-weight: bold;
+    
+}
+.why{
+    color: #090e3d;
+}
+.card{
+  border: 3px solid #f2ff00;
+  border-radius: 20px;
+}
+.card .rest{
+    text-align: center;
+    width: 60px;
+    height: 60px;
+    border: 15px solid purple;
+    border-radius: 15px;
+    margin:20px auto;
+}
+.card .pest{
+    text-align: center;
+    width: 60px;
+    height: 60px;
+    border: 15px solid green;
+    border-radius: 40px;
+    margin:20px auto;
+}
+.card .fest{
+  text-align: center;
+  width: 60px;
+  height: 60px;
+  border: 15px solid blue;
+  border-radius: 15px;
+  margin:20px auto;
+}
+.card h2{
+  color: #090e3d;
+  font-weight: bold;
+}
+.card1{
+  background-color: #666;
+}
+.card2{
+  background-color: #e2e6a8;
+}
+.card3{
+  background-color: antiquewhite;
+}
+.card p{
+  color: black;
+}
+.row{
+  position: relative;
+}
+.d-block{
+  width: 100%;
+  border-radius: 20px;
+  background-position: center;
+  background-size: cover;
+}
+.gem1,
+.gem2,
+.gem3,::before {  border-left: 5px solid #090e3d;
+}
+.carousel-control-next{
+  position: absolute;
+  z-index: 1000;
+}
+.head1::before{
+  content: "";
+  display: inline-block;
+  background-image: url(./assets/components/gem3.jpeg);
+  background-position: center;
+  background-size: cover;
+  margin-right: 5px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50px;
+
+
+}
+.head2::before{
+  content: "";
+  display: inline-block;
+  background-image: url(./assets/components/gem4.jpeg);
+  background-position: center;
+  background-size: cover;
+  margin-right: 5px;
+width: 60px;
+  height: 60px;
+  border-radius: 50px;
+}
+.head3::before{
+  content: "";
+  display: inline-block;
+  background-image: url(./assets/components/gem5.jpeg);
+  background-position: center;
+  background-size: cover;
+  margin-right: 5px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50px;
+}
+.card4{
+  width: 31%;
+  margin: auto;
+  padding-top: 30px;
+  background-color: rgb(253, 228, 232);
+  border: 3px solid greenyellow ;
+  border-radius: 20px;
+}
+.card5{
+  width: 31%;
+  margin: auto;
+  padding-top: 30px;
+  background-color: rgb(213, 232, 185);
+  border: 3px solid greenyellow ;
+  border-radius: 20px;
+}
+.card6{
+  width: 31%;
+  margin: auto;
+  padding-top: 30px;
+  background-color: rgba(230, 211, 189, 0.831);
+  border: 3px solid greenyellow ;
+  border-radius: 20px;
+}
+input{
+  outline: none;
+}
+input:hover,
+input:focus,
+input:active{
+  border: 2px solid rgb(35, 35, 149);
+}
+.kool{
+  padding-top: 20px;
+  background-color: #dcd9d9;
+}
+.mesk{
+  background-color: #ddd8d8;
+  border-radius: 20px;
+}
+.footer h2,h4,p{
+  cursor: pointer;
+}
+.kor,.mot:hover{
+  color: white;
+}
+.link a{
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+}
+.link a:hover{
+  color: white;
+}
+.my-divider{
+  border: 2px solid white;
+}
+.hook:hover{
+  color: white;
+}
+.loader {
+  font-weight: bold;
+  font-family: sans-serif;
+  font-size: 30px;
+  animation: l1 1s linear infinite alternate;
+}
+.loader:before {
+  content:"Loading..."
+}
+ .loade{to{opacity: 0}}
